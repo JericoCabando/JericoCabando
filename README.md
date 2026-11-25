@@ -3,80 +3,14 @@
 <h3 align="center" style="color: #fff">💖Visit Count💖</h3>
 <br>
 <p align="center">
-  <a href="https://gist.github.com/SweetCoding115"><img src="https://profile-counter.glitch.me/SweetCoding115/count.svg" alt="SweetCoding115 :: SweetCoding115's Count" /></a>
+  <a href="https://gist.github.com/JericoCabando"><img src="https://profile-counter.glitch.me/JericoCabando/count.svg" alt="JericoCabando :: JericoCabando's Count" /></a>
 </p>
-
-# My Main Stack
-
-<table align="center">
-  <tr>
-    <td width="30%" align="center">
-      <a href="https://legacy.reactjs.org/docs/getting-started.html"><img src="./assets/react.svg" alt="react" height="100" title="React documentation"></a><br>
-      <a href="https://vuejs.org/guide/introduction.html"><img src="./assets/vue.svg" alt="vue" height="100" title="Vue documentation"></a><br>
-      <a href="https://angular.io/start"><img src="./assets/angular.svg" alt="angular" height="100" title="Angular documentation"></a><br>
-      <a href="https://nodejs.org/en/docs/guides"><img src="./assets/node.svg" alt="node" height="100" title="Node documentation"></a><br>
-      <a href="https://www.php.net/manual/en/index.php"><img src="./assets/php.png" alt="php" height="100" title="PHP documentation"></a><br>
-      <a href="https://docs.oracle.com/en/java/"><img src="./assets/java-original.svg" alt="java" height="100" title="Java documentation"></a><br>
-      <a href="https://docs.python.org/3/library/index.html"><img src="./assets/python-original.svg" alt="python" height="100" title="Python documentation"></a>
-    </td>
-    <td align="center" width="70%">
-      <a href="https://app.daily.dev/jessie31"><img src="./devcard.png" alt="Jessie's Dev Card" width="100%"/></a>
-    </td>
-  </tr>
-</table>
 
 # Languages & Framework
 
 <div style="display: flex; align-items: flex-start; align: center">
 <table align="center">
   <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
-      <br>Webpack
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" />
-      <br>AWS
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C#
-    </td>
-  </tr>
-  <tr>
-  <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
-      <br>Django
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
-      <br>Github
-    </td>
     <td align="center" width="96"> 
         <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
       <br>Git
@@ -150,8 +84,8 @@
 
 <div align="center">
   
-  ![SweetCoding115's github stats](https://github-readme-stats.vercel.app/api?username=SweetCoding115&hide=prs&text_color=586069&layout=compact&hide_border=true&show_icons=true&theme=tokyonight)
-  ![SweetCoding115's github langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SweetCoding115&text_color=586069&layout=compact&hide_border=true&title_color=0366d6&count_private=true&include_all_commits=true&theme=tokyonight&show_icons=true)
+  ![JericoCabando's github stats](https://github-readme-stats.vercel.app/api?username=JericoCabando&hide=prs&text_color=586069&layout=compact&hide_border=true&show_icons=true&theme=tokyonight)
+  ![JericoCabando's github langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JericoCabando&text_color=586069&layout=compact&hide_border=true&title_color=0366d6&count_private=true&include_all_commits=true&theme=tokyonight&show_icons=true)
 
 </div>
 
@@ -188,8 +122,10 @@ Here are some ideas to get you started:
 - 📚 Dedicated to continuous learning in tech trends
 - 🔗 Let's connect! Open to new opportunities and collaborations.<br/>
 
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/c57b7017-ba41-4b54-a480-ee1294793b84/deploy-status)](https://ecom-crm-next-ui.netlify.app)
+Buy me Coffee
+<br>
+<br>
+TPa3V59Vb1FBdPLr5TsdkM7HNDF9bX6uj1
 
 <!--
 ## How to Reach Me
