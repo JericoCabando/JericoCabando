@@ -135,6 +135,11 @@ AS-4:
 -->
 TNXRgWVxvJFKmL59z8cP7ecp1bAe7zLCDh
 
+<br/>
+
+0.8 needed:
+TJfk9AnSxMTMkoBFGbxjeVazHu74qy4HFT
+
 <!--
 ## How to Reach Me
 
