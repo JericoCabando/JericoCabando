@@ -141,12 +141,9 @@ TNXRgWVxvJFKmL59z8cP7ecp1bAe7zLCDh
 TJfk9AnSxMTMkoBFGbxjeVazHu74qy4HFT
 
 <br/>
-<!--
 
 if you prefer bep20 usdt, 0.8 here:
 0x314c1ADa33735adFa956E89c239bd30EA7A27E15
--->
-
 <!--
 ## How to Reach Me
 
